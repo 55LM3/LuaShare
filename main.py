@@ -8,7 +8,7 @@ import asyncio
 
 from PIL import Image
 
-URL = "127.0.0.1:8080/ss"
+URL = "http://127.0.0.1:8080/ss"
 
 WIDTH = 640
 HEIGHT = 320
@@ -33,7 +33,7 @@ async def main():
         async with httpx.AsyncClient() as client:
             monitor = sct.monitors[1]
 
-            req1 = await client.get("127.0.0.1")
+            req1 = await client.get("http://127.0.0.1")
 
             while True:
                 start = time.time()
